@@ -6,6 +6,12 @@ O **folkDex** é uma aplicação de descoberta de pessoas construída com React 
 
 ---
 
+## 💻 Preview
+
+### Tela Principal
+
+<img width="1604" height="1038" alt="image" src="https://github.com/user-attachments/assets/5581115a-0610-45e7-a6bd-03c3c55738f2" />
+
 ## 🎯 O Que Foi Pedido Inicialmente
 
 O desafio original propunha a criação de uma interface de listagem e perfil de usuários seguindo um protótipo no Figma, com os seguintes requisitos estritos:
